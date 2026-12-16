@@ -7,3 +7,5 @@ A cat sells the couch at 3 a.m. The program writes that one line to `entry.txt`.
 ![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/hioraeriska/cat-3am-couch-v5/reward.svg)
 
 Set `MAKEFUN_OUTPUT_DIR`, then run `python3 main.py`.
+
+Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60
